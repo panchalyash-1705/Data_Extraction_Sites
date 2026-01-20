@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.pyc
+
+# Data files
+*.csv
+*.json
+*.xlsx
+*.db
+*.sqlite
+*.pkl
+*.pickle
+
+# Secrets
+.env
+*.key
+credentials.json
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
